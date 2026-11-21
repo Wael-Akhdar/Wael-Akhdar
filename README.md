@@ -7,9 +7,7 @@
 
 ### 🚀 About Me
 
-* 🎓 3rd-year Computer Science student at EPITA, currently focusing on robotics and artificial intelligence.
-* 🔬 Student-Researcher at LRDE (EPITA R&D Lab), implementing Deep Reinforcement Learning algorithms to optimize Automated Theorem Proving.
-* 🎯 **Looking for a 4 to 6-month internship in Computer Engineering starting end of August 2026.**
+* 🎓 4rd-year Computer Science student at EPITA, currently focusing on robotics and artificial intelligence.
 
 ### 🛠️ Tech Stack & Tools
 
