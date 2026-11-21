@@ -8,6 +8,7 @@
 ### 🚀 About Me
 
 * 🎓 4rd-year Computer Science student at EPITA, currently focusing on robotics and artificial intelligence.
+* 🔬 Former Student-Researcher at LRDE (EPITA R&D Lab), implemented Deep Reinforcement Learning algorithms to optimize Automated Theorem Proving.
 
 ### 🛠️ Tech Stack & Tools
 
