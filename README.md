@@ -1,9 +1,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img alt="Wael Akhdar — Computer Science Engineering Student at EPITA" src="assets/banner-light.svg" width="100%"></picture>
 
 <p align="center">
-  <img alt="EPITA" src="https://img.shields.io/badge/EPITA-Engineering_student-0969da?style=flat-square">
-  <img alt="LRDE" src="https://img.shields.io/badge/LRDE-ML_researcher-555?style=flat-square">
-  <img alt="Location" src="https://img.shields.io/badge/Paris-France-555?style=flat-square">
+  <a href="https://www.epita.fr"><img alt="EPITA" src="https://img.shields.io/badge/EPITA-Engineering_student-0969da?style=flat-square"></a>
+  <a href="https://www.lre.epita.fr"><img alt="LRDE" src="https://img.shields.io/badge/LRDE-ML_researcher-555?style=flat-square"></a>
+  <a href="https://www.google.com/maps/place/Paris,+France"><img alt="Location" src="https://img.shields.io/badge/Paris-France-555?style=flat-square"></a>
 </p>
 
 ## About
