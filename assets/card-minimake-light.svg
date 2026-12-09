@@ -6,9 +6,9 @@
 </style>
 <g class="c">
 <rect x="1" y="1" width="438" height="114" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
-<rect class="k" x="1" y="14" width="3" height="88" rx="1.5" fill="#0969da"/>
-<text x="22" y="34" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1f2328">Minimake<tspan class="cu" fill="#0969da">_</tspan></text>
-<text x="22" y="54" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#0969da">C</text>
+<rect class="k" x="1" y="14" width="3" height="88" rx="1.5" fill="#1a7f37"/>
+<text x="22" y="34" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1f2328">Minimake<tspan class="cu" fill="#1a7f37">_</tspan></text>
+<text x="22" y="54" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#1a7f37">C</text>
 <text x="22" y="80" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#59636e">Lightweight GNU Make</text>
 <text x="22" y="98" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#59636e">clone</text>
 </g></svg>

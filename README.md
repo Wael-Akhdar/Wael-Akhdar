@@ -1,7 +1,7 @@
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img alt="Wael Akhdar — Computer Engineering Student at EPITA" src="assets/banner-light.svg" width="64%"></picture> <img alt="Goku Super Saiyan 2" src="assets/goku.gif" width="32%"></p>
 
 <p align="center">
-  <a href="https://www.epita.fr"><img alt="EPITA" src="https://img.shields.io/badge/EPITA-Engineering_student-0969da?style=flat-square"></a>
+  <a href="https://www.epita.fr"><img alt="EPITA" src="https://img.shields.io/badge/EPITA-Engineering_student-1a7f37?style=flat-square"></a>
   <a href="https://www.lre.epita.fr"><img alt="LRDE" src="https://img.shields.io/badge/LRDE-ML_researcher-555?style=flat-square"></a>
   <a href="https://www.google.com/maps/place/Paris,+France"><img alt="Location" src="https://img.shields.io/badge/Paris-France-555?style=flat-square"></a>
 </p>
@@ -33,6 +33,6 @@ Former student-researcher at the LRDE (EPITA R&D lab), where I implemented deep 
 
 ## Contact
 
-[![Email](https://img.shields.io/badge/Email-wael.akhdar@epita.fr-0969da?style=flat-square&logo=gmail&logoColor=white)](mailto:wael.akhdar@epita.fr)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wael_Akhdar-0969da?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wael-akhdar-541491332/)
-[![Instagram](https://img.shields.io/badge/Instagram-wael.akh-0969da?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/wael.akh/)
+[![Email](https://img.shields.io/badge/Email-wael.akhdar@epita.fr-1a7f37?style=flat-square&logo=gmail&logoColor=white)](mailto:wael.akhdar@epita.fr)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Wael_Akhdar-1a7f37?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wael-akhdar-541491332/)
+[![Instagram](https://img.shields.io/badge/Instagram-wael.akh-1a7f37?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/wael.akh/)

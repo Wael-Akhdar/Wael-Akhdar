@@ -10,12 +10,12 @@
 @keyframes sw{from{transform:translateX(-300px)}to{transform:translateX(900px)}}
 .cur{animation:bl 1s steps(1) infinite} @keyframes bl{50%{opacity:0}}
 </style>
-<defs><linearGradient id="g"><stop offset="0" stop-color="#0969da" stop-opacity="0"/><stop offset=".5" stop-color="#0969da" stop-opacity=".3"/><stop offset="1" stop-color="#0969da" stop-opacity="0"/></linearGradient>
+<defs><linearGradient id="g"><stop offset="0" stop-color="#1a7f37" stop-opacity="0"/><stop offset=".5" stop-color="#1a7f37" stop-opacity=".3"/><stop offset="1" stop-color="#1a7f37" stop-opacity="0"/></linearGradient>
 <clipPath id="r"><rect width="700" height="190" rx="12"/></clipPath></defs>
 <rect width="700" height="190" rx="12" fill="#f6f8fa"/>
 <g clip-path="url(#r)"><rect class="sweep" x="0" y="0" width="300" height="190" fill="url(#g)"/></g>
-<rect class="bar" x="48" y="44" width="4" height="102" rx="2" fill="#0969da"/>
-<text class="n" x="72" y="92" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="700" fill="#1f2328">Wael Akhdar<tspan class="cur" fill="#0969da">_</tspan></text>
+<rect class="bar" x="48" y="44" width="4" height="102" rx="2" fill="#1a7f37"/>
+<text class="n" x="72" y="92" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="700" fill="#1f2328">Wael Akhdar<tspan class="cur" fill="#1a7f37">_</tspan></text>
 <text class="s" x="72" y="128" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" fill="#59636e">Computer Engineering Student · EPITA</text>
 <text x="72" y="156" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#59636e" class="w w0">Systems programming</text><text x="72" y="156" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#59636e" class="w w1">AI research</text><text x="72" y="156" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#59636e" class="w w2">Game development</text>
 </svg>
