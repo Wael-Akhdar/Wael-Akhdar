@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img alt="Wael Akhdar — Computer Engineering Student at EPITA" src="assets/banner-light.svg" width="600"></picture> <img alt="Goku Super Saiyan 2" src="assets/goku.gif" width="300" align="middle"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img alt="Wael Akhdar — Computer Engineering Student at EPITA" src="assets/banner-light.svg" width="66%"></picture> <img alt="Goku Super Saiyan 2" src="assets/goku.gif" width="30%" align="middle"></p>
 
 <p align="center">
   <a href="https://www.epita.fr"><img alt="EPITA" src="https://img.shields.io/badge/EPITA-Engineering_student-0969da?style=flat-square"></a>
