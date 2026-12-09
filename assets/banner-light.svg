@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Wael Akhdar, Computer Science Engineering Student at EPITA">
+  <rect width="900" height="190" rx="12" fill="#f6f8fa"/>
+  <rect x="48" y="44" width="4" height="102" rx="2" fill="#0969da"/>
+  <text x="72" y="92" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="700" fill="#1f2328">Wael Akhdar</text>
+  <text x="72" y="128" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" fill="#59636e">Computer Science Engineering Student · EPITA</text>
+  <text x="72" y="156" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#59636e">Systems programming · AI research · Game development</text>
+</svg>
