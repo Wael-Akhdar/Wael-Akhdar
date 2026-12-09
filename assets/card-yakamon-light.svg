@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="116" viewBox="0 0 440 116" role="img" aria-label="Yakamon">
+<style>
+.c{animation:in .7s 0.48s ease-out both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.b{stroke-dasharray:120 1180;animation:run 5s linear -5.2s infinite}@keyframes run{to{stroke-dashoffset:-1300}}
+</style>
+<g class="c">
+<rect x="1" y="1" width="438" height="114" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+<rect class="b" x="1" y="1" width="438" height="114" rx="10" fill="none" stroke="#0969da" stroke-width="2" stroke-linecap="round"/>
+<text x="22" y="34" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="18" font-weight="700" fill="#1f2328">Yakamon</text>
+<text x="22" y="54" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" fill="#0969da">Java · REST API</text>
+<text x="22" y="80" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#59636e">RESTful backend API for a</text>
+<text x="22" y="98" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#59636e">creature-collection game</text>
+</g></svg>
