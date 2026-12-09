@@ -1,7 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-label="Wael Akhdar, Computer Science Engineering Student at EPITA">
-  <rect width="900" height="190" rx="12" fill="#0d1117"/>
-  <rect x="48" y="44" width="4" height="102" rx="2" fill="#4493f8"/>
-  <text x="72" y="92" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="700" fill="#f0f6fc">Wael Akhdar</text>
-  <text x="72" y="128" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" fill="#9198a1">Computer Science Engineering Student · EPITA</text>
-  <text x="72" y="156" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#9198a1">Systems programming · AI research · Game development</text>
+<style>
+.bar{transform-origin:50px 44px;animation:grow 1s ease-out both}
+@keyframes grow{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.n{animation:in .9s .2s ease-out both} .s{animation:in .9s .5s ease-out both}
+@keyframes in{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}
+.w{opacity:0;animation:cyc 9s infinite} .w1{animation-delay:3s} .w2{animation-delay:6s}
+@keyframes cyc{0%{opacity:0;transform:translateY(8px)}4%,30%{opacity:1;transform:none}34%,100%{opacity:0;transform:translateY(-8px)}}
+.sweep{animation:sw 5s linear infinite}
+@keyframes sw{from{transform:translateX(-300px)}to{transform:translateX(1200px)}}
+.cur{animation:bl 1s steps(1) infinite} @keyframes bl{50%{opacity:0}}
+</style>
+<defs><linearGradient id="g"><stop offset="0" stop-color="#4493f8" stop-opacity="0"/><stop offset=".5" stop-color="#4493f8" stop-opacity=".35"/><stop offset="1" stop-color="#4493f8" stop-opacity="0"/></linearGradient>
+<clipPath id="r"><rect width="900" height="190" rx="12"/></clipPath></defs>
+<rect width="900" height="190" rx="12" fill="#0d1117"/>
+<g clip-path="url(#r)"><rect class="sweep" x="0" y="0" width="300" height="190" fill="url(#g)"/></g>
+<rect class="bar" x="48" y="44" width="4" height="102" rx="2" fill="#4493f8"/>
+<text class="n" x="72" y="92" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="700" fill="#f0f6fc">Wael Akhdar<tspan class="cur" fill="#4493f8">_</tspan></text>
+<text class="s" x="72" y="128" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" fill="#9198a1">Computer Science Engineering Student · EPITA</text>
+<text x="72" y="156" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#9198a1" class="w w0">Systems programming</text><text x="72" y="156" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#9198a1" class="w w1">AI research</text><text x="72" y="156" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#9198a1" class="w w2">Game development</text>
 </svg>
