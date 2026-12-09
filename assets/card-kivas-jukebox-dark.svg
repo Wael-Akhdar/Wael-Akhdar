@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="116" viewBox="0 0 440 116" role="img" aria-label="KIVAS Jukebox">
 <style>
-.c{animation:in .7s 0.45s ease-out both}
+.c{animation:in .7s 0.36s ease-out both}
 @keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.b{stroke-dasharray:120 900;animation:run 6s linear infinite}
-@keyframes run{to{stroke-dashoffset:-1020}}
+.b{stroke-dasharray:120 1180;animation:run 6s linear infinite}
+@keyframes run{to{stroke-dashoffset:-1300}}
 </style>
 <g class="c">
 <rect x="1" y="1" width="438" height="114" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
